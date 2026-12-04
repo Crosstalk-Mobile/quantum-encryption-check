@@ -82,7 +82,7 @@ The only network request the extension makes on its own: for tabs that were alre
 
 Issues and pull requests are welcome.
 
-Found a security problem? Please report it privately through [crosstalkmobile.com](https://crosstalkmobile.com) instead of opening a public issue.
+Found a security problem? Please report it privately. See [SECURITY.md](SECURITY.md) for how. Don't open a public issue.
 
 ## License
 
