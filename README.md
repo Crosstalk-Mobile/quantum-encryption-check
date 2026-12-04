@@ -35,6 +35,8 @@ The fix is ML-KEM, a key exchange method designed to resist quantum computers. N
 
 **From Firefox Add-ons (recommended):** [addons.mozilla.org/firefox/addon/quantum-encryption-check](https://addons.mozilla.org/firefox/addon/quantum-encryption-check/)
 
+**From GitHub:** download the signed `.xpi` from the [latest release](https://github.com/Crosstalk-Mobile/quantum-encryption-check/releases/latest), then in Firefox open `about:addons`, click the gear icon and choose **Install Add-on From File…** This is the same Mozilla-signed build as the store version, but it won't update automatically.
+
 **From source**, for testing or auditing:
 
 1. Clone this repo.
