@@ -1,0 +1,99 @@
+:root {
+  --green: #15803d;
+  --green-bg: #ecfdf3;
+  --red: #b91c1c;
+  --red-bg: #fef2f2;
+  --gray: #4b5563;
+  --gray-bg: #f3f4f6;
+  --text: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 340px;
+  margin: 0;
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: #fff;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+.hero.pq { background: var(--green-bg); }
+.hero.classical, .hero.insecure { background: var(--red-bg); }
+.hero.unknown { background: var(--gray-bg); }
+
+h1 { margin: 0; font-size: 18px; font-weight: 700; }
+.hero.pq h1 { color: var(--green); }
+.hero.classical h1, .hero.insecure h1 { color: var(--red); }
+.hero.unknown h1 { color: var(--gray); }
+
+.host {
+  margin: 2px 0 0;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+.explain { margin: 12px 16px; }
+
+.details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 12px;
+  margin: 0 16px 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.details[hidden] { display: none; }
+.details dt { color: var(--muted); }
+.details dd { margin: 0; word-break: break-word; font-variant-numeric: tabular-nums; }
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px 12px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+.brand {
+  flex: none;
+  display: block;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background: #fff;
+}
+.brand img { display: block; }
+.brand:hover { box-shadow: 0 0 0 2px #e5e7eb; }
+footer a { color: #1d4ed8; font-weight: 600; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+footer .sub { display: block; font-size: 11px; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --green: #4ade80; --green-bg: #0f2a1a;
+    --red: #f87171; --red-bg: #2c1212;
+    --gray: #d1d5db; --gray-bg: #1f2937;
+    --text: #f3f4f6; --muted: #9ca3af; --line: #374151;
+  }
+  body { background: #111827; }
+  footer a { color: #93c5fd; }
+  .brand:hover { box-shadow: 0 0 0 2px #4b5563; }
+}

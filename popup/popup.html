@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header id="hero" class="hero unknown">
+    <img id="badge" src="../icons/gray.svg" width="44" height="44" alt="">
+    <div>
+      <h1 id="headline">Checking…</h1>
+      <p id="host" class="host"></p>
+    </div>
+  </header>
+
+  <p id="explain" class="explain"></p>
+
+  <dl id="details" class="details" hidden>
+    <dt>Key exchange</dt><dd id="kea"></dd>
+    <dt>TLS version</dt><dd id="proto"></dd>
+    <dt>Cipher</dt><dd id="cipher"></dd>
+    <dt>Signature</dt><dd id="sig"></dd>
+    <dt>Cert issuer</dt><dd id="issuer"></dd>
+    <dt>Encrypted ClientHello</dt><dd id="ech"></dd>
+  </dl>
+
+  <label class="toggle">
+    <input type="checkbox" id="alerts">
+    Alert me when a site isn't quantum-safe
+  </label>
+
+  <footer>
+    <a id="brand" class="brand" href="https://crosstalkmobile.com" title="Visit CrosstalkMobile.com">
+      <img src="../icons/crosstalk-logo.png" width="120" height="34" alt="Crosstalk Mobile">
+    </a>
+    <div class="credit">
+      Built by <a class="brand-link" href="https://crosstalkmobile.com">CrosstalkMobile.com</a>
+      <span class="sub">5G mobile internet provider</span>
+    </div>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
